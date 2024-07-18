@@ -3,6 +3,7 @@
 ## Category
 ### Unity
 - [Update() 종류](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Update()-%EC%A2%85%EB%A5%98)
+- [CharacterController 컴포넌트](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/CharacterController-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8)
 
 ### Unity Netcode
 - [Netcode 구성요소](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Netcode-%EA%B5%AC%EC%84%B1-%EC%9A%94%EC%86%8C)
