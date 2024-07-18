@@ -5,7 +5,7 @@
 - [Update() 종류](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Update()-%EC%A2%85%EB%A5%98)
 - [CharacterController 컴포넌트](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/CharacterController-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8)
 
-### 2. Unity Game Development Patterns
+### 2. Unity Game Development Patterns [Why?](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/%EB%82%98%EB%8A%94-%EC%99%9C-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4%EC%9D%84-%EA%B3%B5%EB%B6%80%ED%95%98%EB%A0%A4%EB%8A%94%EA%B0%80)
 
 ### 3. Unity Netcode
 - [Netcode 구성요소](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Netcode-%EA%B5%AC%EC%84%B1-%EC%9A%94%EC%86%8C)
