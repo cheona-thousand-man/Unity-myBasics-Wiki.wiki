@@ -10,6 +10,7 @@
 - [자주 쓰이는 개념](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Unity-%EA%B0%9C%EB%B0%9C%EC%97%90-%EC%9E%90%EC%A3%BC-%EC%93%B0%EC%9D%B4%EB%8A%94-%EA%B0%9C%EB%85%90)
 - [Singleton 게임 매니저](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Singleton-%EA%B2%8C%EC%9E%84-%EB%A7%A4%EB%8B%88%EC%A0%80)
 - [Native State Pattern 캐릭터 상태 관리](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/State-Pattern-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC)
+- [Event Bus 게임 이벤트 관리](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Event-Bus-%EA%B2%8C%EC%9E%84-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B4%80%EB%A6%AC)
 
 ### 3. Unity Netcode
 - [Netcode 구성요소](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Netcode-%EA%B5%AC%EC%84%B1-%EC%9A%94%EC%86%8C)
