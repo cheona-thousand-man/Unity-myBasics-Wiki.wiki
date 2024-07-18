@@ -31,11 +31,11 @@
 - **Unity event, Action**
   - **Unity Event**   
 `public UnityEvent myEvent;`   
-`myEvent.AddListner(MyEventListnet);`   
+`myEvent.AddListner(MyEventListner);`   
 `myEvent.Invoke();`
   - **Unity Action**   
 `public Action myAction;`   
-`myAction = MeyActionMethod;`   
+`myAction += MeyActionMethod;`   
 `myAction?.Invoke();`
 - **ScriptableObject** 데이터 컨테이너, 인스턴스(게임 설정/상태/데이터 등)를 에셋으로 저장
   - 게임 데이터와 로직 분리(오브젝트X): 데이터 중심 설계
