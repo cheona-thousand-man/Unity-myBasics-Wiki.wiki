@@ -1,4 +1,4 @@
-### Unity에서 Update(), FixedUpdate(), 그리고 FixedUpdateNetwork() 차이와 용도
+### Unity에서 Update(), LateUpdate(), FixedUpdate(), FixedUpdateNetwork() 차이와 용도
 
 #### 1. Update()
 -실행 주기
@@ -21,7 +21,32 @@ void Update()
     transform.Translate(Vector3.forward * Time.deltaTime);
 }
 ```
-#### 2. FixedUpdate()
+#### 2. LateUpdate()
+- 실행 주기
+  - LateUpdate()는 프레임의 마지막(Update()가 완료)에 호출
+- 주 용도
+  - 캐릭터의 이동이나 물리 연산이 완료된 후 카메라의 위치를 조정
+  - 객체의 최종 위치를 기반으로 하는 작업 처리
+```
+using UnityEngine;
+
+public class CameraFollow : MonoBehaviour
+{
+    public Transform target; // 따라갈 타겟 (캐릭터)
+    public Vector3 offset; // 카메라와 타겟 간의 거리
+
+    void LateUpdate()
+    {
+        if (target != null)
+        {
+            // 카메라의 위치를 타겟의 위치에 맞추어 업데이트
+            transform.position = target.position + offset;
+        }
+    }
+}
+
+```
+#### 3. FixedUpdate()
 - 실행 주기
   - FixedUpdate() 메서드는 고정된 시간 간격마다 호출됩니다. 이 시간 간격은 Unity의 물리 엔진 업데이트 주기와 일치합니다.
 - 주 용도
@@ -38,7 +63,7 @@ void FixedUpdate()
     rb.AddForce(Vector3.up * 10f);
 }
 ```
-#### 3. FixedUpdateNetwork()
+#### 4. FixedUpdateNetwork()
 - 실행 주기
   - FixedUpdateNetwork()는 네트워크 관련 업데이트를 위해 사용되는 메서드로, 일반적인 Unity API에는 포함되어 있지 않습니다. 이 메서드는 Photon과 같은 네트워크 라이브러리에서 사용될 수 있습니다.
 - 주 용도
