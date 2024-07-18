@@ -8,6 +8,7 @@
 ### 2. Unity Game Development Patterns [Why?](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/%EB%82%98%EB%8A%94-%EC%99%9C-%EB%94%94%EC%9E%90%EC%9D%B8-%ED%8C%A8%ED%84%B4%EC%9D%84-%EA%B3%B5%EB%B6%80%ED%95%98%EB%A0%A4%EB%8A%94%EA%B0%80)
 - [게임 기획서 작성](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/%EA%B2%8C%EC%9E%84-%EA%B8%B0%ED%9A%8D%EC%84%9C%EB%8A%94-%EC%96%B4%EB%96%BB%EA%B2%8C-%EC%9E%91%EC%84%B1%ED%95%98%EC%A7%80)
 - [자주 쓰이는 개념](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Unity-%EA%B0%9C%EB%B0%9C%EC%97%90-%EC%9E%90%EC%A3%BC-%EC%93%B0%EC%9D%B4%EB%8A%94-%EA%B0%9C%EB%85%90)
+- [Singleton 게임 매니저](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Singleton-%EA%B2%8C%EC%9E%84-%EB%A7%A4%EB%8B%88%EC%A0%80)
 
 ### 3. Unity Netcode
 - [Netcode 구성요소](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Netcode-%EA%B5%AC%EC%84%B1-%EC%9A%94%EC%86%8C)
