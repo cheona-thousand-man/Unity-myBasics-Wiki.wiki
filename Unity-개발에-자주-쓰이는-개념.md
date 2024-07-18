@@ -29,14 +29,15 @@
 ### Unity Engine 기능
 - **prefab**
 - **Unity event, Action**
-  - **Unity Event**   
+  - **Unity Event** 멀티캐스트 델리게이트 역할(다중 구독 가능)   
 `public UnityEvent myEvent;`   
 `myEvent.AddListner(MyEventListner);`   
 `myEvent.Invoke();`
-  - **Unity Action**   
+  - **Unity Action** 단일 델리게이트 방식(다중 구독 불가)   
 `public Action myAction;`   
-`myAction += MeyActionMethod;`   
-`myAction?.Invoke();`
+`myAction = MeyActionMethod;`   
+`myAction?.Invoke();`   
+   → `myEvent.AddListner(myAction);`   
 - **ScriptableObject** 데이터 컨테이너, 인스턴스(게임 설정/상태/데이터 등)를 에셋으로 저장
   - 게임 데이터와 로직 분리(오브젝트X): 데이터 중심 설계
   - Inspecter에서 편집 가능
