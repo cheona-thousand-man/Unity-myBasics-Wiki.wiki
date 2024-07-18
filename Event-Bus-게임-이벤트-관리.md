@@ -27,3 +27,16 @@
   - 1:1 혹은 1:소수의 구독 이벤트의 경우, 이벤트 버스로 관리하지 않음
 
 ## 이벤트 버스 구현 예제 UML
+![image](https://github.com/user-attachments/assets/3e84e5a4-5e51-4abe-b380-8c8993a31fad)
+
+## 대안
+### 1. **옵저버**
+- 오브젝트(subject)가 오브젝트(observer) 목록을 유지/관리하며 내부 상태 변경을 알리는 방식(오래된 방식)
+- Entity 그룹 간 1:N 관계에서 고려할 패턴
+### 2. **이벤트 큐**
+- publisher가 생성한 이벤트를 큐에 저장 후 편한 시간에 subscriber에게 전달
+- publisher와 subscriber 간 시각적 관계 분리
+### 3. **ScriptableObject**
+- Unity에서 만들 수 있는 이벤트 시스템
+- 새로운 커스텀 이벤트 구현 용이
+- 확장 및 조정할 수 있는 이벤트 시스템 구현
