@@ -25,3 +25,4 @@
 - [Lightship Shared AR 방식](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Lightship-ARDK-Shared-AR-%EB%84%A4%ED%8A%B8%EC%9B%8C%ED%81%AC-%EC%9B%90%EB%A6%AC)
 
 ### 6. Photon Fusion2
+- [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
