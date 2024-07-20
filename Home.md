@@ -2,7 +2,7 @@
 
 ## Category
 ### 1. C#
-- [get, set 접근자](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/get-set-%EC%A0%91%EA%B7%BC%EC%9E%90)
+- [get, set 접근자](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/get,-set-%EC%A0%91%EA%B7%BC%EC%9E%90)
 
 ### 2. Unity
 - [Update() 종류](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Update()-%EC%A2%85%EB%A5%98)
