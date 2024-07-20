@@ -34,27 +34,19 @@
 #### 2. 메서드
 - **Despawn (NetworkObject networkObject, bool allowPredicted=false)** Destroys a NetworkObject.
 - **Disconnect (PlayerRef player)** Disconnect a player from the server.
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
-- ****
+- **Exists (NetworkId id)** Returns if the Fusion.Simulation contains a NetworkObject with given id in the current State SimulationSnapshot.
+- **Exists (NetworkObject obj)** Returns if the Fusion.Simulation contains a reference to a NetworkObject in the current State SimulationSnapshot.
+- **FindObject (NetworkId oref)** Get the NetworkObject instance for this NetworkRunner from a NetworkId.
+- **GetPlayerObject (PlayerRef player)** Gets the network object associated with a specific player.
+- **GetPlayerUserId (PlayerRef player=default)** Gets Player's UserID.
+- **HasAnyActiveConnections ()**
+- **IsPlayerActive (PlayerRef player) / IsPlayerValid (PlayerRef player)**
+- **SendRpc (SimulationMessage *message{, out RpcSendResult info})** Sends RPC message. Not meant to be used directly, ILWeaver calls this.
+- **SetPlayerObject (PlayerRef player, NetworkObject networkObject)** Sets the network object associated with this player.
+- **Shutdown (bool destroyGameObject=true, ShutdownReason shutdownReason=ShutdownReason.Ok, bool forceShutdownProcedure=false)**
+- **Spawn (GameObject prefab, Vector3? position=null, Quaternion? rotation=null, PlayerRef? inputAuthority=null, OnBeforeSpawned onBeforeSpawned=null, NetworkObjectPredictionKey? predictionKey=null, bool syncPhysics=true)** Attempts to network instantiate a NetworkObject using a GameObject. The supplied GameObject must have a NetworkObject component.
+- **StartGame (StartGameArgs args)** Starts the local Fusion Runner and takes care of all major setup necessary.
+- **TryFindBehaviour (NetworkBehaviourId bref, out NetworkBehaviour behaviour)** Get the NetworkBehaviour instance for this NetworkRunner from a NetworkBehaviourId.
 
 ## 상세
 ### Runner 지원 컴포넌트
