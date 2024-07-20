@@ -41,7 +41,7 @@
 - **GetPlayerUserId (PlayerRef player=default)** Gets Player's UserID.
 - **HasAnyActiveConnections ()**
 - **IsPlayerActive (PlayerRef player) / IsPlayerValid (PlayerRef player)**
-- **SendRpc (SimulationMessage *message{, out RpcSendResult info})** Sends RPC message. Not meant to be used directly, ILWeaver calls this.
+- **SendRpc (SimulationMessage message {, out RpcSendResult info})** Sends RPC message. Not meant to be used directly, ILWeaver calls this.
 - **SetPlayerObject (PlayerRef player, NetworkObject networkObject)** Sets the network object associated with this player.
 - **Shutdown (bool destroyGameObject=true, ShutdownReason shutdownReason=ShutdownReason.Ok, bool forceShutdownProcedure=false)**
 - **Spawn (GameObject prefab, Vector3? position=null, Quaternion? rotation=null, PlayerRef? inputAuthority=null, OnBeforeSpawned onBeforeSpawned=null, NetworkObjectPredictionKey? predictionKey=null, bool syncPhysics=true)** Attempts to network instantiate a NetworkObject using a GameObject. The supplied GameObject must have a NetworkObject component.
