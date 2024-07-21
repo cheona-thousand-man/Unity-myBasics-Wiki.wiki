@@ -70,7 +70,6 @@
 
 ### Player / PlayerRef 구조체
 - [전용 서버/공유 모드 게임 서버 제외] 모든 Peer는 입력을 제공하는 사용자로 간주
-- NetworkBehaviour를 상속받은 클래스의 Runner는 해당 NetworkBehaviour가 속한 NetworkRunner 인스턴스 지
 - NetworkRunner에는 관련된 PlayerRef 구조체 값 보유
   - **로컬**(클라이언트) PlayerRef = Runner.LocalPlayer
   - **서버** PlayerRef.None
