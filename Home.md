@@ -27,3 +27,4 @@
 ### 6. Photon Fusion2 [API](https://doc-api.photonengine.com/en/fusion/current/index.html)
 - [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
 - [NetworkRunner](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkRunner)
+- [NetworkObject](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkObject)
