@@ -30,3 +30,4 @@
 - [NetworkObject](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkObject)
 - [NetworkBehaviour](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkBehaviour)
 - [NetworkProjectConfig](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Network-Project-Config)
+- [Spawning](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spawning)
