@@ -28,3 +28,4 @@
 - [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
 - [NetworkRunner](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkRunner)
 - [NetworkObject](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkObject)
+- [NetworkBehaviour](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkBehaviour)
