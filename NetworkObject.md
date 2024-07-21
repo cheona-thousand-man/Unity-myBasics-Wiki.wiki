@@ -53,3 +53,35 @@ Object가 서버에 생성되고, Network Object & State가 연관된 모든 Pee
   - Network Object는 모든 자식 NetworkBehaviour에서 Spawned() 호출
   - 이후 Network Object 유효함 → 네트워크 속성 / Rpc 메서드 접근 가능
   - FixedUpdateNetwork() / Render() 같은 모든 관련 이벤트 메서드&인터페이스 호출 시작
+
+### 5. State Authority
+- PlayerRef에 의해 모든 Attached Network Object has (명시적or암시적) State Authority
+- [Runner.StateAuthority == PlayerRef.None] 서버 Peer가 암시적 State Authority 보유
+#### A. 서버 모드(Host/Dedicated/Single)
+- Runner.StateAuthority == PlayerRef.None(서버가 항상 상태 권한 보유)
+- 상태 권한 변경 불가
+#### B. 공유 서버 모드    
+> NetworkObject.StateAuthority는 유효한 PlayerRef
+- 상태 권한은 할당 불가
+  - (현재 상태 권한이 있더라도)플레이어는 상태 권한을 다른 플레이어에게 할당 불가
+- 상태 권한은 획득 가능
+  - 플레이어의 Object.RequestStateAuthority() 호출로 권한 획득 시도 가능
+- RequestStateAuthority() 성공 조건(둘 중 하나)
+  - NetworkObject.AllowStateAuthorityOverrider == ture
+  - 이전 상태 권한 소유자가 Object.ReleaseStateAuthority()를 호출한 경우
+#### C. Input Authority
+- 서버 모드(Host/Dedicated/Single)에서만 적용(공유 서버 모드 적용X)
+- GetInput() 호출 시, 해당 객체에 대해 반환될 Player 입력
+
+### 6. Replication(복제)
+- **when NetworkObject attached** 
+  - 각 Tick과 함께 시뮬레이션
+  - State Authority는 결과 상태를 다른 모든 Peer에게 복제
+
+### 7. Interest Management
+- NetworkObject 복제 대상 Player 제한 가능
+  - Area Of Interest를 활용한 특정 Player Object 업데이트 제외
+
+### 8. Netsting(중첩)
+- NetworkObject 충접 지원
+  - NetworkObject가 계층 구조에서 다른 Object의 자식이 되는 것
