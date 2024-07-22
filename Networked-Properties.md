@@ -49,17 +49,21 @@ public override void FixedUpdateNetwork()
 - **사용자 정의 INetworkStructs**
 - **Fusion 정의 INetworkStructs**
   - NetworkString<>
+    - 네트워크에서 문자열 데이터 전송
   - IFixedStorage<>
   - NetworkBool
+    - 네트워크에서 bool 값 전송
   - Ptr
   - Angle
   - BitSet64, BitSet128, BitSet192, BitSet256
   - PlayerRefSet
   - NetworkId
   - NetworkButtons
+    - 네트워크고 버튼 입력 상태 전송 / 여러 개의 버튼 상태를 단일 변수로 전송 
   - NetworkRNG
   - NetworkObjectGuid
   - NetworkPrefabRef
+    - 네트워크 객체 생성 / 특정 Prefab과 연결된 작업 수행 / 동적 생성이 필요한 오브젝트를 다른 Client와 동기화
   - NetworkObjectHeader
   - NetworkPrefabId
   - SceneRef
