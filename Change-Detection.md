@@ -30,6 +30,64 @@ public class Example : NetworkBehaviour
 ```
 > `nameof(OnColorChanged)`는 메서드 이름 문자열을 속성에 제공하기 위해 사용됩니다. 이를 통해 함수 이름을 리팩토링할 때 속성이 자동으로 새 이름으로 업데이트됩니다.
 
+### OnNetworkedPropertyChanged
+- NetworkedProperty의 값이 변경될 때 호출
+- 값이 변경된 후 다른 클라이언트와의 동기화가 이루어지며, 이 메서드를 통해 해당 변경 사항을 처리하거나, 사용자 인터페이스 업데이트, 게임 로직 수행
+```C#
+public class Player : NetworkBehaviour
+{
+    [Networked]
+    public int HP { get; set; }
+
+    public override void OnNetworkedPropertyChanged<T>(T oldValue, T newValue)
+    {
+        base.OnNetworkedPropertyChanged<T>(oldValue, newValue);
+
+        // 체력 값이 변경될 때마다 UI 업데이트
+        if (typeof(T) == typeof(int) && newValue is int newHP)
+        {
+            UpdateHealthUI(newHP);
+        }
+    }
+
+    private void UpdateHealthUI(int newHP)
+    {
+        // UI 요소를 업데이트하는 코드
+        Debug.Log($"Player's health updated to: {newHP}");
+    }
+}
+```
+
+### OnStateChanged
+- NetworkBehaviour의 상태가 변경될 때 호출
+- 상태 변경에 따라 추가적인 초기화나 설정 작업 수행
+- NetworkedProperty뿐만 아니라 객체의 전체적인 상태에 대한 변경 감지
+```C#
+public class Player : NetworkBehaviour
+{
+    [Networked]
+    public bool IsDead { get; set; }
+
+    public override void OnStateChanged()
+    {
+        base.OnStateChanged();
+
+        // 플레이어의 상태가 변경될 때마다 호출됨
+        if (IsDead)
+        {
+            HandlePlayerDeath();
+        }
+    }
+
+    private void HandlePlayerDeath()
+    {
+        // 플레이어가 죽었을 때 처리할 로직
+        Debug.Log("Player has died. Triggering death sequence...");
+        // 예를 들어, 게임 오버 화면을 표시하거나 리스폰을 처리합니다.
+    }
+}
+```
+
 #### 이전 값
 변경 발생 전의 이전 값 접근
 ```C#
