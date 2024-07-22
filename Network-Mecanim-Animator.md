@@ -35,4 +35,4 @@ void FixedUpdateNetwork()
 - `Animator.SetTrigger()` 대신 `NetworkMecanimAnimator.SetTrigger()` 메서드 권장
   - `Animator` 컴포넌트의 값을 `NetworkMecanimAnimator`가 캡처하기 전에 기본 bool 값이 false로 재설정될 수 있음
   - `NetworkMecanimAnimator.SetTrigger()`에는 `passThroughOnInputAuthority` 옵션O 
-    - 입력 권한(Input Authority)에서 즉시 1Animator.SetTrigger()1 호출
+    - 입력 권한(Input Authority)에서 즉시 `Animator.SetTrigger()` 호출
