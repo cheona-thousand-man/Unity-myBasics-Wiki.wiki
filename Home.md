@@ -37,6 +37,7 @@
   - [Change Detection](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Change-Detection)
   - [Data Streaming](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Data-Streaming)
 - Sync Component
+  - [NetworkTransform](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Network-Transform)
 - Fusion Type
   - [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
 - [Spawning](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spawning)
