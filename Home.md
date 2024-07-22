@@ -31,6 +31,7 @@
   - [NetworkBehaviour](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkBehaviour)
 - [NetworkProjectConfig](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Network-Project-Config)
 - [Data Transfer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Data-Transfer)
-- [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
+- Fusion Type
+  - [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
 - [Spawning](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spawning)
 - [PlayerRef](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/PlayerRef)
