@@ -3,7 +3,7 @@
 
 ### 사용법
 - `NetworkTRSP`는 모든 Fusion Transform 및 Rigidbody 동기화 컴포넌트(예: `NetworkTransform`, `NetworkRigidbody`)의 기본 클래스
-- 관심 영역(AOI) 처리를 지원하거나 미래의 사용자 정의 Shared Server 플러그인과 호환되도록 필요한 사용자 정의 동기화 컴포넌트의 기본 클래스로 사용
+- 관심 영역(AOI) 처리를 지원하거나, 사용자 정의 Shared Server 플러그인과 호환되도록 필요한 사용자 정의 동기화 컴포넌트의 기본 클래스로 사용
 
 ### TRSP 정의
 TRSP는 Translate(변환), Rotation(회전), Scale(스케일), Parent(부모)의 약어
