@@ -26,9 +26,10 @@
 
 ### 6. Photon Fusion2 [API](https://doc-api.photonengine.com/en/fusion/current/index.html)
 - [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
-- [NetworkRunner](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkRunner)
-- [NetworkObject](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkObject)
-- [NetworkBehaviour](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkBehaviour)
+- [NetworkRunner/Object/Behaviour 간 관계](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkRunner,-NetworkObject,-NetworkBehaviour-%EA%B0%84-%EA%B4%80%EA%B3%84)
+  - [NetworkRunner](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkRunner)
+  - [NetworkObject](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkObject)
+  - [NetworkBehaviour](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkBehaviour)
 - [NetworkProjectConfig](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Network-Project-Config)
 - [Spawning](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spawning)
 - [PlayerRef](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/PlayerRef)
