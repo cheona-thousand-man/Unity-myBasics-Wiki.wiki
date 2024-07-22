@@ -33,6 +33,7 @@
 - [Data Transfer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Data-Transfer)
   - [Networked Properties](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Networked-Properties)
   - [Remote Procedure Calls](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Remote-Procedure-Calls-(PRC))
+  - [Player Input](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Player-Input)
 - Fusion Type
   - [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
 - [Spawning](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spawning)
