@@ -31,7 +31,8 @@
   - [NetworkBehaviour](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkBehaviour)
 - [NetworkProjectConfig](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Network-Project-Config)
 - [Data Transfer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Data-Transfer)
-  - [NetworkedProperties](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Networked-Properties)
+  - [Networked Properties](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Networked-Properties)
+  - [Remote Procedure Calls](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Remote-Procedure-Calls-(PRC))
 - Fusion Type
   - [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
 - [Spawning](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spawning)
