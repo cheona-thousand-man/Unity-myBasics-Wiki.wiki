@@ -37,9 +37,9 @@
   - [Change Detection](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Change-Detection)
   - [Data Streaming](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Data-Streaming)
 - Sync Component
+  - [NetworkTRSP](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkTRSP)
   - [Network Transform](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Network-Transform)
   - [Netwrok Mecanim Animator](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Network-Mecanim-Animator)
-  - [NetworkTRSP](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkTRSP)
 - Fusion Type
   - [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
 - [Spawning](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spawning)
