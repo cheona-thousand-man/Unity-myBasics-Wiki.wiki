@@ -35,6 +35,7 @@
   - [Remote Procedure Calls](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Remote-Procedure-Calls-(PRC))
   - [Player Input](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Player-Input)
   - [Change Detection](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Change-Detection)
+  - [Data Streaming](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Data-Streaming)
 - Fusion Type
   - [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
 - [Spawning](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spawning)
