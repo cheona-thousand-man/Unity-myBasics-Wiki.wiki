@@ -42,6 +42,7 @@
   - [Netwrok Mecanim Animator](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Network-Mecanim-Animator)
   - [Netwrok Rigidbody](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkRigibody)
 - Fusion Type
+  - [INetworkStruct](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/INetworkStruct)
   - [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
 - [Spawning](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spawning)
 - [PlayerRef](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/PlayerRef)
