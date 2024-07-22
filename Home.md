@@ -43,6 +43,7 @@
   - [Netwrok Rigidbody](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkRigibody)
 - Fusion Type
   - [INetworkStruct](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/INetworkStruct)
+  - [Network Collection](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Network-Collection)
   - [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
 - [Spawning](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spawning)
 - [PlayerRef](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/PlayerRef)
