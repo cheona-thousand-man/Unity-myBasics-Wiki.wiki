@@ -39,6 +39,7 @@
 - Sync Component
   - [Network Transform](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Network-Transform)
   - [Netwrok Mecanim Animator](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Network-Mecanim-Animator)
+  - [NetworkTRSP](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/NetworkTRSP)
 - Fusion Type
   - [TickTimer](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/TickTimer)
 - [Spawning](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spawning)
