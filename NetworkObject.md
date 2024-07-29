@@ -73,10 +73,10 @@ Object가 서버에 생성되고, Network Object & State가 연관된 모든 Pee
 - 서버 모드(Host/Dedicated/Single)에서만 적용(공유 서버 모드 적용X)
 - GetInput() 호출 시, 해당 객체에 대해 반환될 Player 입력
 #### D. NetworkObject의 [Networked] Property에 대한 접근 권한 설정
-`GetComponent<NetworkObject>().Flags |= NetworkObjectFlags.MasterClientObject;`
-- *호스트-클라이언트 모드* `Host`만 해당 오브젝트에 있는 [Networked] 속성 읽기/쓰기 권한 보유
-- *공유 모드* `Master Client`만 해당 오브젝트에 있는 [Networked] 속성 읽기/쓰기 권한 보유
-- *일반 클라이언트* `Local Client`는 해당 오브젝트에 있는 [Networked] 속성 읽기 권한만 보유 / non-Networked 속성의 경우 로컬 인스턴스별로 변경가능
+> GetComponent<NetworkObject>().Flags |= NetworkObjectFlags.MasterClientObject;
+- **호스트-클라이언트 모드** `Host`만 해당 오브젝트에 있는 [Networked] 속성 읽기/쓰기 권한 보유
+- **공유 모드** `Master Client`만 해당 오브젝트에 있는 [Networked] 속성 읽기/쓰기 권한 보유
+- **일반 클라이언트** `Local Client`는 해당 오브젝트에 있는 [Networked] 속성 읽기 권한만 보유 / non-Networked 속성의 경우 로컬 인스턴스별로 변경가능
 
 ### Replication(복제)
 - **when NetworkObject attached** 
