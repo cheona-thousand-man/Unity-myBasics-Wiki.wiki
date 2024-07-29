@@ -77,7 +77,7 @@ public override void FixedUpdateNetwork()
   - [Capacity] 속성을 사용하여 최대 길이를 설정한 `NetworkArray<T>`
   - [Capacity] 속성을 사용하여 최대 개수를 설정한 `NetworkDictionary<K, V>`
   - [Capacity] 속성을 사용하여 최대 개수를 설정한 `NetworkLinkedList<T>`
-미리 정의된 IFixedStorage 유형 중 하나를 사용하여 최대 크기를 설정한 `NetworkString<_size>` (_X로 명명된 저장소 구조체의 크기 예: _32)
+- 미리 정의된 IFixedStorage 유형 중 하나를 사용하여 최대 크기를 설정한 `NetworkString<_size>` (_X로 명명된 저장소 구조체의 크기 예: _32)
 
 ### Fusion 객체 Type 네트워킹
 - NetworkObject 및 NetworkBehaviour 참조는 NetworkBehaviour의 네트워크 속성이 될 수 있음(참조는 INetworkStruct에서 유효하지 않음)
