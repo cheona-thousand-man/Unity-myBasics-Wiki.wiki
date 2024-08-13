@@ -24,6 +24,7 @@
 
 ## 방문자 패턴 구현 예제
 ### 1. 구현 UML
+![image](https://github.com/user-attachments/assets/17fb4409-5437-483f-9a54-3e25bf266b65)
 
 ### 2. 구현 시 고려사항
 - **파워업 메커니즘**
