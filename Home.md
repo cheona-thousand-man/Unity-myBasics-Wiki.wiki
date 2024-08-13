@@ -18,6 +18,7 @@
 - [Native State Pattern 캐릭터 상태 관리](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/State-Pattern-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%83%81%ED%83%9C-%EA%B4%80%EB%A6%AC)
 - [Event Bus 게임 이벤트 관리](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Event-Bus-%EA%B2%8C%EC%9E%84-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B4%80%EB%A6%AC)
 - [Command Pattern 리플레이 시스템](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Command-Pattern-%EB%A6%AC%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%ED%98%84)
+- [Object Pool 메모리 최적화](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Object-Pool-%EC%B5%9C%EC%A0%81%ED%99%94)
 
 ### 4. Unity Netcode
 - [Netcode 구성요소](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Netcode-%EA%B5%AC%EC%84%B1-%EC%9A%94%EC%86%8C)
