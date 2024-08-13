@@ -25,6 +25,14 @@
 ## 방문자 패턴 구현 예제
 ### 1. 구현 UML
 ![image](https://github.com/user-attachments/assets/17fb4409-5437-483f-9a54-3e25bf266b65)
+- [step1] `ClientVisitor 클래스`에서 `PowerUpAction() 메서드` 내의 `PowerUp Engine 버튼` 클릭 감지   
+  → `_bikeController.Accetp(EnginePowerUp)` 실행
+- [step2] `BikeController 클래스`에서 다음의 모든 클래스 `BikeWeapon`, `BikeEngine`, `BikeShield`에게 `ClientVisitor 클래스의 필드 EnginePowerUp(ScriptableObject)` 전달   
+  → `IBikeElement.Accept(EnginePowerUp)` 실행
+- [step3] 다음의 모든 클래스 `BikeWeapon`, `BikeEngine`, `BikeShield`에서 `ClientVisitor 클래스의 필드 EnginePowerUp (ScriptableObject)`에서 일부 속성 실행하도록 허용   
+  → `EnginePowerUp.Visit(this)` 실행
+- [step4] `ClientVisitor 클래스의 필드 EnginePowerUp (ScriptableObject)`에서 `Overloading`된 여러 메서드에서 IBikeElement에 해당하는 메서드를 실행   
+  → `Visit(BikeShield)`, `Visit(BikeWeapon)`, `Visit(BikeEngine)` 중에서 `Visit(BikeWeapon)` 실행
 
 ### 2. 구현 시 고려사항
 - **파워업 메커니즘**
