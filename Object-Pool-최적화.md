@@ -30,7 +30,7 @@
   - `총알/파티클/적 캐릭터` 게임 플레이 중 자주 생성되고 파괴되는 경우, 반복적인 CPU 호출(오브젝트 생성 or 파괴) 부담 완화
 
 ## 오브젝트 풀 구현 예제 UML
-![image](https://github.com/user-attachments/assets/3d8d2518-f627-49a6-a2db-6aab18598b8c)
+![image](https://github.com/user-attachments/assets/cae921c8-971b-4c0d-b6a6-364756cf13c2)
 
 ## 대안
 ### 프로토타입prototype 패턴
