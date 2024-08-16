@@ -18,6 +18,7 @@
 
 ## 공간 분할 예제 구현 
 ### 1. 구현 UML
+![image](https://github.com/user-attachments/assets/9b661a8e-e020-4ad5-b2df-d677421bc79b)
 
 ### 2. 구현 시 고려사항
 - 프로그래머는 (개발 초기 단계에서) 팀의 레벨 디자이너Level Designer를 위한 커스텀 레벨 에디터Custom Level Editor 구현 필요
