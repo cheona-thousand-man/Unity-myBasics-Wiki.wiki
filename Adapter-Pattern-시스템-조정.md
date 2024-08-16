@@ -41,4 +41,4 @@
 - 기존의 클래스 사이에 어댑터를 배치하여 원하는 기능 추가 가능
 
 ## 어댑터 패턴 구현 예제 UML
- 
+![image](https://github.com/user-attachments/assets/9df03bc1-b832-4196-8e63-f5e3d250fb2a)
