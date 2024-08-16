@@ -21,6 +21,7 @@
 - [Object Pool 메모리 최적화](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Object-Pool-%EC%B5%9C%EC%A0%81%ED%99%94)
 - [Observer Pattern 컴포넌트 분리](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Observer-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B6%84%EB%A6%AC)
 - [Visitor Pattern 파워업 구현](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Visitor-%ED%8C%8C%EC%9B%8C%EC%97%85-%EA%B5%AC%ED%98%84)
+- [Strategy Pattern 드론 동작 구현](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Strategy-Pattern-%EB%93%9C%EB%A1%A0-%EA%B5%AC%ED%98%84)
 
 ### 4. Unity Netcode
 - [Netcode 구성요소](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Netcode-%EA%B5%AC%EC%84%B1-%EC%9A%94%EC%86%8C)
