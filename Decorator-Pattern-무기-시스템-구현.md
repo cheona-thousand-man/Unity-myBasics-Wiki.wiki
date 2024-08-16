@@ -38,6 +38,7 @@
 
 ## 데커레이터 패턴 구현 예제
 ### 1. 구현 UML
+![image](https://github.com/user-attachments/assets/f0e588f7-9826-4da9-b410-614bd6c1739d)
 
 ### 2. 구현 시 고려사항
 - 모든 오토바이 전면에 레이저 빔을 발사하는 총 장착
