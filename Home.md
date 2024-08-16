@@ -19,11 +19,12 @@
 - [Event Bus 게임 이벤트 관리](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Event-Bus-%EA%B2%8C%EC%9E%84-%EC%9D%B4%EB%B2%A4%ED%8A%B8-%EA%B4%80%EB%A6%AC)
 - [Command Pattern 리플레이 시스템](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Command-Pattern-%EB%A6%AC%ED%94%8C%EB%A0%88%EC%9D%B4-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%ED%98%84)
 - [Object Pool 메모리 최적화](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Object-Pool-%EC%B5%9C%EC%A0%81%ED%99%94)
-- [Observer Pattern 컴포넌트 분리](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Observer-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-%EB%B6%84%EB%A6%AC)
+- [Observer Pattern 컴포넌트 분리](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Observer-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8-https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/_new%EB%B6%84%EB%A6%AC)
 - [Visitor Pattern 파워업 구현](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Visitor-%ED%8C%8C%EC%9B%8C%EC%97%85-%EA%B5%AC%ED%98%84)
 - [Strategy Pattern 드론 동작 구현](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Strategy-Pattern-%EB%93%9C%EB%A1%A0-%EA%B5%AC%ED%98%84)
 - [Decorator Pattern 무기 시스템 구현](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Decorator-Pattern-%EB%AC%B4%EA%B8%B0-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EA%B5%AC%ED%98%84)
 - [Spatial Partition 레벨 에디터 구현](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spatial-Partition-%EB%A0%88%EB%B2%A8-%EC%97%90%EB%94%94%ED%84%B0-%EA%B5%AC%ED%98%84)
+- [Adapter Pattern 시스템 조정](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Adapter-Pattern-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%A1%B0%EC%A0%95)
 
 ### 4. Unity Netcode
 - [Netcode 구성요소](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Netcode-%EA%B5%AC%EC%84%B1-%EC%9A%94%EC%86%8C)
