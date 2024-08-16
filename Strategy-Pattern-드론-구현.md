@@ -2,7 +2,7 @@
 **Strategy Pattern** 객체가 어떤 동작을 사용할 것인지 런타임 시 결정하도록 연기
 - 전략이라는 개별 클래스에 캡슐화된 일련의 행동 정의
 - 전략 간 변경 가능하며, 동작을 변경하기 위해 대상 컨텍스트 객체에 할당   
-![image](https://github.com/user-attachments/assets/7a0e0536-896d-44f7-af32-a8e7e1cdeaaf)
+![image](https://github.com/user-attachments/assets/e6e69009-7569-4464-a6b5-31108027a99e)
   - **컨텍스트context** 
     - 다양하고 구체적인 전략 클래스를 사용 
     - 전략 인터페이스로 상호작용하는 클래스
@@ -38,12 +38,13 @@
   - 런타임 시, 정의된 선택 기준에 따라 특정 작업을 수행하도록 엔티티에 행동 적용 
 
 ## 전략 패턴 구현 예제
-### 1. 구현 UML
+### 1. 구현 UML   
+![image](https://github.com/user-attachments/assets/e27a695e-e861-4837-a240-302eadb0a81a)
 
 ### 2. 구현 시 고려사항
 - 플레이어와 상호작용하지 않고 정해진 동작 수행
 - **드론의 공격 전술**
-  - **보빙bobbing 기동전술** 레이저 빔을 소면서 상하로 기동
-  - **위빙weaving 기동전술** 사격 중 좌우로 기동
-  - **폴백fallback 기동전술** 사격 중 뒤로 기동
+  - **보빙bobbing 기동전술maneuver** 레이저 빔을 소면서 상하로 기동
+  - **위빙weaving 기동전술maneuver** 사격 중 좌우로 기동
+  - **폴백fallback 기동전술maneuver** 사격 중 뒤로 기동
 - **단일 무기** 45도 각도로 지면을 향해 발사하는 전면 레이저 빔
