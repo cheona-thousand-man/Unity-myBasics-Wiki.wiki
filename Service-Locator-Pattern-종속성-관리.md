@@ -34,6 +34,7 @@
 
 ## 서비스 로케이터 패턴 구현 예제
 ### 1. 구현 UML
+![image](https://github.com/user-attachments/assets/067da683-2052-43c2-85b3-675c77427f21)
 
 ### 2. 구현 시 고려사항
 - **Service Provider**
