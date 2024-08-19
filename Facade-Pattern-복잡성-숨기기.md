@@ -27,6 +27,7 @@
 
 ## 퍼사드 패턴 구현 예제
 ### 1. 구현 UML
+![image](https://github.com/user-attachments/assets/a0bba19c-a21d-4efb-a31e-101d27ffb1db)
 
 ### 2. 구현 시 고려사항
 - **오토바이 엔진** 디자인
