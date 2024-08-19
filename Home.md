@@ -26,6 +26,7 @@
 - [Spatial Partition 레벨 에디터 구현](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Spatial-Partition-%EB%A0%88%EB%B2%A8-%EC%97%90%EB%94%94%ED%84%B0-%EA%B5%AC%ED%98%84)
 - [Adapter Pattern 시스템 조정](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Adapter-Pattern-%EC%8B%9C%EC%8A%A4%ED%85%9C-%EC%A1%B0%EC%A0%95)
 - [Facade Pattern 복잡성 숨기기](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Facade-Pattern-%EB%B3%B5%EC%9E%A1%EC%84%B1-%EC%88%A8%EA%B8%B0%EA%B8%B0)
+- [Service Locator Pattern 종속성 관리](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Service-Locator-Pattern-%EC%A2%85%EC%86%8D%EC%84%B1-%EA%B4%80%EB%A6%AC)
 
 ### 4. Unity Netcode
 - [Netcode 구성요소](https://github.com/cheona-thousand-man/Unity-myBasics-Wiki/wiki/Netcode-%EA%B5%AC%EC%84%B1-%EC%9A%94%EC%86%8C)
