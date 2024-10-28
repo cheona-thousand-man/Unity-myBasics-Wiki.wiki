@@ -64,7 +64,7 @@ public class Player : NetworkBehaviour {
 - **Channel**(기본값 Reliable) RPC가 전송 중 손실될 수 있는 경우 Unreliable로 설정
 - **InvokeLocal**(기본값 true) RPC가 로컬 클라이언트에서 호출될지 여부
 - **InvokeResim**(기본값 false) 재시뮬레이션 중에 RPC가 호출될지 여부
--**TickAligned**(기본값 true) RPC가 전송된 틱에서 또는 이후에 RPC를 실행할지 여부 설정
+- **TickAligned**(기본값 true) RPC가 전송된 틱에서 또는 이후에 RPC를 실행할지 여부 설정
 ```C#
 [Rpc (RpcSources.All, RpcTargets.All, InvokeLocal = true, InvokeResim = true, TickAligned = false )]
 void RpcStartBoost(){
